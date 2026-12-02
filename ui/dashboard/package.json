@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@angular/build": "20.3.42",
-    "@angular/cli": "20.3.42",
+    "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "20.3.34",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/d3-scale": "^4.0.8",
